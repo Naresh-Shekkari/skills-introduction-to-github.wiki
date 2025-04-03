@@ -8,7 +8,7 @@
 - [Getting Started](getting-started.md)
 
 ## Configurations
-- [Build Configurations](Configs.md)
+- [Build Configurations](Configs)
 - [Deployment Guide](deployment-guide.md)
 
 ## Advanced Topics
