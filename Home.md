@@ -1,17 +1,11 @@
 # Project Documentation 
 
-## Home Page
-- [Home](Home.md)
-
 ## Introduction
-- [Index-Page](Index.md)
-- [Getting Started](getting-started.md)
+- [Index-Page](Index)
 
 ## Configurations
 - [Build Configurations](Configs)
-- [Deployment Guide](deployment-guide.md)
 
 ## Advanced Topics
-- [Performance Tuning](performance-tuning.md)
-- [Security Best Practices](security.md)
+- [Performance Tuning](AKS)
 
