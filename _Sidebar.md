@@ -1,10 +1,10 @@
 # Project info
 
-## X
+## Configuratoin
 - [Index-Page](Index)
 - [Getting Started](getting-started)
 
-## B
+## Introduction
 - [Build Configurations](Configs)
 ## D
 - [Performance Tuning](AKS)
